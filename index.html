@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Master — Aprenda HTML do Zero ao Avançado</title>
+  <meta name="description" content="Curso interativo de HTML com exemplos visuais, comparações errado vs certo e exercícios práticos.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button id="hamburger" aria-label="Abrir menu" onclick="toggleSidebar()">
+  <span></span><span></span><span></span>
+</button>
+
+<div id="app">
+  <aside id="sidebar">
+    <div class="sidebar-logo">
+      <div class="logo-text">&lt;HTML<span class="logo-accent">Master</span>/&gt;</div>
+      <p>Do zero ao projeto final — 10 tópicos</p>
+    </div>
+    <div class="sidebar-progress">
+      <div class="progress-row">
+        <span id="progress-text">0 de 10 tópicos</span>
+        <span id="progress-pct">0%</span>
+      </div>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="progress-fill"></div>
+      </div>
+    </div>
+    <div class="sidebar-search">
+      <input type="search" id="search-input" placeholder="🔍 Buscar tópico..." oninput="filterTopics(this.value)" autocomplete="off">
+    </div>
+    <nav id="nav"></nav>
+    <div class="sidebar-footer">
+      <span class="kbd-hint">⬅ ➡ setas para navegar</span>
+    </div>
+  </aside>
+
+  <main id="main">
+    <div id="topics-container"></div>
+  </main>
+</div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
